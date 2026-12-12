@@ -1,0 +1,155 @@
+{
+  "role": "Backend Software Engineer",
+  "location": "Austin, TX",
+  "summary": "Backend Software Engineer demand in Austin is modest, with only 9 active postings. Pay transparency is moderate, with 5 disclosed salaries revealing a median of $167.5k and a $115k‑$180k interquartile range. The thin posting volume suggests a competitive hiring environment.",
+  "insights": [
+    {
+      "category": "demand",
+      "finding": "Backend Software Engineer demand in Austin is modest, reflected by 9 recent postings.",
+      "evidence_count": 9,
+      "confidence": "Low",
+      "confidence_rationale": "Only 9 relevant postings (<10) meet the Low threshold."
+    },
+    {
+      "category": "compensation",
+      "finding": "Median base salary is $167,500, with the interquartile range spanning $115,000 to $180,000.",
+      "evidence_count": 5,
+      "confidence": "Medium",
+      "confidence_rationale": "5 disclosed salaries (≥3) and 55.6% disclosure share (>10%) meet the Medium threshold."
+    },
+    {
+      "category": "skills",
+      "finding": "Most common technical skills are Node.js, Python, SQL, and T‑SQL.",
+      "evidence_count": 4,
+      "confidence": "Low",
+      "confidence_rationale": "Each skill appears in only 1 posting (<10), meeting the Low threshold."
+    },
+    {
+      "category": "competition",
+      "finding": "Hiring is spread across several firms; the top two employers (Fathom Management and Oracle) account for 4 of the 9 postings.",
+      "evidence_count": 9,
+      "confidence": "Low",
+      "confidence_rationale": "Only 9 postings (<10) meet the Low threshold."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Software Engineer",
+    "salary_band": "$115,000‑$180,000",
+    "top_skills_to_lead": [
+      "Node.js",
+      "Python",
+      "SQL",
+      "T-SQL"
+    ],
+    "sourcing_tip": "Run targeted LinkedIn campaigns highlighting Node.js and Python expertise and showcase the $115k‑$180k salary range to attract qualified candidates."
+  },
+  "hiring_outlook": "Hard to fill",
+  "hiring_outlook_reason": "Only 9 recent postings indicate a thin talent pool, making it challenging to secure qualified Backend Engineers in Austin.",
+  "metrics": {
+    "total_fetched": 18,
+    "relevant_count": 9,
+    "date_range": {
+      "oldest": "2026-11-15",
+      "newest": "2026-12-11"
+    },
+    "recency_breakdown": {
+      "last_7_days": 5,
+      "8_to_30_days": 4,
+      "over_30_days": 0,
+      "unknown_date": 0
+    },
+    "top_employers": [
+      {
+        "company": "Fathom Management LLC",
+        "count": 2
+      },
+      {
+        "company": "Oracle",
+        "count": 2
+      },
+      {
+        "company": "Self Financial",
+        "count": 1
+      },
+      {
+        "company": "PayPal",
+        "count": 1
+      },
+      {
+        "company": "Scadea Solutions Inc",
+        "count": 1
+      },
+      {
+        "company": "CrowdStrike",
+        "count": 1
+      },
+      {
+        "company": "PlayStation",
+        "count": 1
+      }
+    ],
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_count": 5,
+    "predicted_only_count": 4,
+    "missing_count": 0,
+    "disclosed_share_pct": 55.6,
+    "salary_min": 115000.0,
+    "salary_p25": 115000.0,
+    "salary_median": 167500.0,
+    "salary_p75": 180000.0,
+    "salary_max": 187600.0,
+    "salary_notes": [
+      "Excluded 4 Adzuna-predicted salary estimates from disclosed pay statistics."
+    ],
+    "top_skills": [
+      {
+        "skill": "Node.js",
+        "count": 1,
+        "share_pct": 11.1
+      },
+      {
+        "skill": "Python",
+        "count": 1,
+        "share_pct": 11.1
+      },
+      {
+        "skill": "SQL",
+        "count": 1,
+        "share_pct": 11.1
+      },
+      {
+        "skill": "T-SQL",
+        "count": 1,
+        "share_pct": 11.1
+      }
+    ],
+    "qualitative_themes": []
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "What specific engineering discipline are you hiring for (e.g., Software, Mechanical, Electrical, Civil, etc.)?",
+        "answer": "Backend Software Engineer (Python / cloud services)"
+      },
+      {
+        "question": "Which city or region within Texas should candidates be based in, or is remote acceptable?",
+        "answer": "Austin, TX metro area"
+      },
+      {
+        "question": "What work mode do you prefer (on‑site, remote, hybrid)?",
+        "answer": "(Skipped / unclear)"
+      }
+    ],
+    "postings_fetched": 18,
+    "postings_analysed": 9,
+    "search_retries_used": 0,
+    "search_queries_run": [
+      "what='Backend Software Engineer', where='Austin, TX', country='us', max_days_old=30"
+    ],
+    "assumptions": [],
+    "data_limitations": [
+      "Excluded 4 Adzuna-predicted salary estimates from disclosed pay statistics."
+    ]
+  }
+}

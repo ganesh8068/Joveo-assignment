@@ -1,0 +1,237 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Bangalore shows strong demand for Data Analysts with 48 relevant postings in the last month. Salary transparency is modest, with only 12.5% of listings disclosing pay (median INR 1.28M). The market is competitive, as multiple employers are actively hiring.",
+  "insights": [
+    {
+      "category": "demand",
+      "finding": "48 relevant Data Analyst postings in Bangalore over the past month, indicating robust hiring activity.",
+      "evidence_count": 48,
+      "confidence": "High",
+      "confidence_rationale": ">=30 postings"
+    },
+    {
+      "category": "compensation",
+      "finding": "6 postings disclosed salary (12.5% share); median INR 1,275,000, P25 INR 1,100,000, P75 INR 1,562,500.",
+      "evidence_count": 6,
+      "confidence": "Medium",
+      "confidence_rationale": "3-9 disclosed salaries OR >=10% disclosure share"
+    },
+    {
+      "category": "skills",
+      "finding": "SQL appears in 6 postings (12.5%); other top skills are AI, Analytics, Data Modeling, Data Science, Reporting.",
+      "evidence_count": 48,
+      "confidence": "High",
+      "confidence_rationale": ">=30 postings"
+    },
+    {
+      "category": "competition",
+      "finding": "Eight distinct employers are hiring, with Eurofins GSC IT DC (3 postings), Smiths Detection (2), Euromonitor (2) leading the field.",
+      "evidence_count": 48,
+      "confidence": "High",
+      "confidence_rationale": ">=30 postings"
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 1,100,000 – 1,562,500 (annual, based on disclosed P25‑P75)",
+    "top_skills_to_lead": [
+      "SQL",
+      "AI",
+      "Analytics",
+      "Data Modeling",
+      "Data Science",
+      "Reporting"
+    ],
+    "sourcing_tip": "Emphasize AI/ML exposure and strong SQL expertise in the ad copy; target LinkedIn groups and local meetups focused on Business Intelligence and AI in Bangalore."
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "High posting volume and multiple active employers make the talent pool competitive.",
+  "metrics": {
+    "total_fetched": 49,
+    "relevant_count": 48,
+    "date_range": {
+      "oldest": "2026-11-12",
+      "newest": "2026-12-12"
+    },
+    "recency_breakdown": {
+      "last_7_days": 17,
+      "8_to_30_days": 31,
+      "over_30_days": 0,
+      "unknown_date": 0
+    },
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "count": 3
+      },
+      {
+        "company": "Smiths Detection",
+        "count": 2
+      },
+      {
+        "company": "Euromonitor",
+        "count": 2
+      },
+      {
+        "company": "HyrHub",
+        "count": 2
+      },
+      {
+        "company": "India’s first online school",
+        "count": 1
+      },
+      {
+        "company": "ascendion",
+        "count": 1
+      },
+      {
+        "company": "Gururo",
+        "count": 1
+      },
+      {
+        "company": "IBM",
+        "count": 1
+      }
+    ],
+    "currency": "INR",
+    "period": "annual",
+    "disclosed_count": 6,
+    "predicted_only_count": 0,
+    "missing_count": 42,
+    "disclosed_share_pct": 12.5,
+    "salary_min": 600000.0,
+    "salary_p25": 1100000.0,
+    "salary_median": 1275000.0,
+    "salary_p75": 1562500.0,
+    "salary_max": 1950000.0,
+    "salary_notes": [],
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "count": 6,
+        "share_pct": 12.5
+      },
+      {
+        "skill": "AI",
+        "count": 4,
+        "share_pct": 8.3
+      },
+      {
+        "skill": "Analytics",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "Data Modeling",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "Data Science",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "Reporting",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "Automation",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Business Intelligence",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Data Engineering",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Data Governance",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Data Warehousing",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Power BI",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Python",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "API",
+        "count": 1,
+        "share_pct": 2.1
+      },
+      {
+        "skill": "Azure",
+        "count": 1,
+        "share_pct": 2.1
+      },
+      {
+        "skill": "Blockchain",
+        "count": 1,
+        "share_pct": 2.1
+      },
+      {
+        "skill": "Conversational Analytics",
+        "count": 1,
+        "share_pct": 2.1
+      },
+      {
+        "skill": "DAX",
+        "count": 1,
+        "share_pct": 2.1
+      },
+      {
+        "skill": "Data Analysis",
+        "count": 1,
+        "share_pct": 2.1
+      },
+      {
+        "skill": "Data Architecture",
+        "count": 1,
+        "share_pct": 2.1
+      }
+    ],
+    "qualitative_themes": [
+      "Strong emphasis on data governance and quality across analyst roles",
+      "Integration of AI/ML and data science capabilities even in traditional analyst positions",
+      "Domain‑specific tools (e.g., Salesforce) and business intelligence platforms are common requirements",
+      "A mix of senior and mid‑level titles, with several contract or fixed‑term opportunities"
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "postings_fetched": 49,
+    "postings_analysed": 48,
+    "search_retries_used": 0,
+    "search_queries_run": [
+      "what='Data Analyst', where='Bangalore', country='in', max_days_old=30"
+    ],
+    "assumptions": [
+      "Role is Data Analyst in Bangalore.",
+      "Seniority and work mode were not specified, so insights aggregate across all levels.",
+      "Salary figures are annual INR and reflect only employer‑disclosed data."
+    ],
+    "data_limitations": [
+      "Only 6 of 48 postings disclosed salary, limiting confidence in compensation benchmarks.",
+      "Missing salary data for 42 postings (87.5%).",
+      "Skill frequencies are based on top‑listed skills; less common requirements may be under‑represented."
+    ]
+  }
+}

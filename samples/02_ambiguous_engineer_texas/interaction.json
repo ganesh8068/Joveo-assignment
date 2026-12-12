@@ -1,0 +1,20 @@
+[
+  {
+    "interrupt": {
+      "type": "clarification",
+      "reason": "The role 'Engineer' is a broad umbrella term and the location 'Texas' is a large state, both lacking the specificity needed for an accurate job board query.",
+      "questions": [
+        "What specific engineering discipline are you hiring for (e.g., Software, Mechanical, Electrical, Civil, etc.)?",
+        "Which city or region within Texas should candidates be based in, or is remote acceptable?",
+        "What work mode do you prefer (on\u2011site, remote, hybrid)?"
+      ],
+      "instructions": "Answer the questions below (plain text, list of answers, or dict) to resume."
+    },
+    "resume": {
+      "answers": [
+        "Backend Software Engineer (Python / cloud services)",
+        "Austin, TX metro area"
+      ]
+    }
+  }
+]

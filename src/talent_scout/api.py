@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import uuid
 from pathlib import Path
 from typing import Any, Literal, Optional
@@ -143,8 +144,20 @@ def resume_run(thread_id: str, body: ResumeRunRequest) -> RunResponse:
 
 
 # Serve built React static bundle when available (`frontend/dist`)
-_FRONTEND_DIST = Path(__file__).resolve().parent.parent.parent / "frontend" / "dist"
-if _FRONTEND_DIST.is_dir():
+def _resolve_frontend_dist() -> Optional[Path]:
+    candidates = [
+        Path(os.environ["FRONTEND_DIST"]) if os.environ.get("FRONTEND_DIST") else None,
+        Path(__file__).resolve().parent.parent.parent / "frontend" / "dist",
+        Path.cwd() / "frontend" / "dist",
+    ]
+    for path in candidates:
+        if path and path.is_dir():
+            return path
+    return None
+
+
+_FRONTEND_DIST = _resolve_frontend_dist()
+if _FRONTEND_DIST is not None:
     assets_dir = _FRONTEND_DIST / "assets"
     if assets_dir.is_dir():
         app.mount("/assets", StaticFiles(directory=assets_dir), name="assets")

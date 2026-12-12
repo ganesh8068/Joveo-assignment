@@ -49,8 +49,10 @@ flowchart TD
 - A free [Groq API key](https://console.groq.com/)
 - Free [Adzuna API credentials](https://developer.adzuna.com/) (`ADZUNA_APP_ID` and `ADZUNA_APP_KEY`)
 
-### 2. Install Backend & Frontend Dependencies
+### 2. Clone & Install Dependencies
 ```bash
+git clone https://github.com/ganesh8068/Joveo-assignment.git
+cd Joveo-assignment
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt -e .
@@ -102,13 +104,18 @@ Optional second HITL pause (review/edit search plan before fetching):
 .venv/bin/python cli.py --role "Data Analyst" --location "Bangalore" --approve-plan
 ```
 
-### Option C: Generate Sample Runs
-Runs both the clear (`Data Analyst, Bangalore`) and ambiguous (`Engineer, Texas`) scenarios against live APIs and saves `brief.json`, `brief.md`, and `interaction.json` under `samples/`:
+### Option C: Sample Runs (`samples/`)
+Pre-generated live sample runs (JSON, Markdown, and HITL interaction logs) are included in:
+- Clear request: [`samples/01_clear_data_analyst_bangalore/`](samples/01_clear_data_analyst_bangalore/brief.md)
+- Ambiguous HITL request: [`samples/02_ambiguous_engineer_texas/`](samples/02_ambiguous_engineer_texas/brief.md)
+
+To regenerate both scenarios against live APIs:
 ```bash
 .venv/bin/python scripts/run_samples.py
 ```
 
 ### Option D: Run Tests (Mocked APIs — No Keys Required)
+Runs all 17 unit, graph-routing, schema, and FastAPI tests offline:
 ```bash
 .venv/bin/pytest -v
 ```
